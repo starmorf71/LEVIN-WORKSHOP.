@@ -15,7 +15,7 @@ jobs:
       - name: Unpack project
         run: |
           mkdir extracted
-          unzip -o LEVIN_WORKSHOP_v3.zip -d extracted
+          unzip -o LEVIN_WORKSHOP_v4.zip -d extracted
           cp -R extracted/levin-workshop/. .
 
       - name: Setup JDK 17
